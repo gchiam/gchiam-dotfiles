@@ -37,7 +37,7 @@ jobs:
         node-version: ${{ env.NODE_VERSION }}
 
     - name: Lint markdown files
-      uses: DavidAnson/markdownlint-cli2-action@07035fd053f7be764496c0f8d8f9f41f98305101 # v22.0.0
+      uses: DavidAnson/markdownlint-cli2-action@3ce8f712b5d8f31acd8e201be6d97e3d2bb23eb7 # v25.1.0
       with:
         globs: |
           "**/*.md"
